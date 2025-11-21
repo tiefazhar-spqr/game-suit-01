@@ -90,7 +90,11 @@ if(skorPemain > skorKomputer) {
     hasilAkhir += "Hasilnya seri, silakan dicoba kembali"
 }
 
-alert(hasilAkhir)
+const seri = totalRonde-skorPemain-skorKomputer
+
+if(!seri){
+    alert(hasilAkhir)
+}
 
 
 
